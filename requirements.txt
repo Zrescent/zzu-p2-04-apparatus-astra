@@ -1,0 +1,13 @@
+# 系统字体：Windows 使用 Microsoft YaHei，macOS 使用 PingFang SC，Linux 使用 Noto Sans CJK SC。
+# 字体不是 pip 依赖；缺少相应字形时必须安装字体并目检，文本可提取不等于显示正确。
+# Python 3.10+（CairoSVG 2.9.1 的核验基线）
+# 核心建模、布局、SVG 与对应表仅使用 Python 标准库。
+# CairoSVG：LGPL-3.0-or-later；还需其正常 Cairo 系统后端。
+CairoSVG>=2.9,<3
+# Pillow：重开 PNG、检查尺寸和像素。
+Pillow>=10,<13
+# PyMuPDF：重开 PDF、检查单页、文本与渲染像素；缺失时只降级深检，不伪造通过。
+PyMuPDF>=1.24,<3
+
+# 可选备用渲染器，PyPI resvg-py（仅在 Cairo 不可用时使用）
+resvg-py==0.5.0

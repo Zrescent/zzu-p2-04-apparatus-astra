@@ -1,0 +1,13 @@
+{
+  "title": "最小合成装置示例",
+  "components": [
+    {"id": "A", "code": "A01", "name": "部件甲", "quantity": 1, "kind": "device", "source": "task.md#部件A", "ports": [{"id": "OUT", "label": "输出"}]},
+    {"id": "B", "code": "B01", "name": "部件乙", "quantity": 1, "kind": "device", "source": "task.md#部件B", "ports": [{"id": "IN", "label": "输入"}]}
+  ],
+  "connections": [
+    {"id": "E1", "kind": "material", "from": "A.OUT", "to": "B.IN", "direction": "forward", "label": "给定物料流", "source": "task.md#连接E1"}
+  ],
+  "steps": [
+    {"id": "S1", "order": 1, "action": "按给定清单核对连接", "component_ids": ["A", "B"], "depends_on": [], "source": "task.md#步骤S1"}
+  ]
+}

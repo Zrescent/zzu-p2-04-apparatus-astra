@@ -1,0 +1,7 @@
+{
+  "case_id": "minimal-synthetic-demo",
+  "output_contract": {
+    "formats": ["svg", "png", "pdf"],
+    "require_source_mapping": true
+  }
+}
